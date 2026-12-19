@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T18:06:14",
+  "last_updated": "2026-12-19T18:06:48",
   "html": {
     "https://web.archive.org/web/20240827145101if_/https://twitter.com/Isunia177991/status/1828445119093317721": {
       "status": "done",
@@ -6944,22 +6944,25 @@
       "last_updated": "2026-09-29T08:29:31"
     },
     "https://pbs.twimg.com/profile_images/2104549344280276992/D1GhA8PB_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261007135042_twitter_com_Isunia177991_status_2107830984322293775.json"
-      ]
+      ],
+      "last_updated": "2026-12-19T18:06:47"
     },
     "https://pbs.twimg.com/profile_images/2093612144868917248/shluetDt_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261007135052_twitter_com_Isunia177991_status_2107831023111463297.json"
-      ]
+      ],
+      "last_updated": "2026-12-19T18:06:47"
     },
     "https://pbs.twimg.com/profile_images/2106088334418407424/58Zw0Z3b_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261008135042_twitter_com_Isunia177991_status_2108193372083245082.json"
-      ]
+      ],
+      "last_updated": "2026-12-19T18:06:47"
     }
   },
   "media": {
@@ -15272,7 +15275,7 @@
       "last_updated": "2026-12-19T18:03:46"
     },
     "20261007135042_twitter_com_Isunia177991_status_2107830984322293775.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -15281,10 +15284,10 @@
           "https://pbs.twimg.com/profile_images/2104549344280276992/D1GhA8PB_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-19T18:06:14"
+      "last_updated": "2026-12-19T18:06:47"
     },
     "20261007135052_twitter_com_Isunia177991_status_2107831023111463297.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -15293,7 +15296,7 @@
           "https://pbs.twimg.com/profile_images/2093612144868917248/shluetDt_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-19T18:06:14"
+      "last_updated": "2026-12-19T18:06:47"
     },
     "20261007135139_twitter_com_Isunia177991_status_2107831220880957790.json": {
       "status": "done",
@@ -15308,7 +15311,7 @@
       "last_updated": "2026-12-19T18:03:46"
     },
     "20261008135042_twitter_com_Isunia177991_status_2108193372083245082.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HUC8IZmbgAALGpn.jpg"
@@ -15319,7 +15322,7 @@
           "https://pbs.twimg.com/profile_images/2106088334418407424/58Zw0Z3b_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-19T18:06:14"
+      "last_updated": "2026-12-19T18:06:47"
     }
   }
 }
